@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736425635997",
+    "project_id": "voxa-43a1a",
+    "storage_bucket": "voxa-43a1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293188692278:android:a4d22f1ad3a79c94b0ab97",
+        "android_client_info": {
+          "package_name": "com.bhavani.voxa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2T0rnrW9Owq-Gl1Axq86cQT0ftlJnDQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
